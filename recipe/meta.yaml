@@ -1,13 +1,13 @@
 {% set name = "symjit" %}
-{% set version = "2.29.6" %}
+{% set version = "2.30.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/9b/f5/7f6502745bcbc1a359ec6c94d191ba4063e8dffa11cee42d32d74b2c1625/symjit-{{ version }}.tar.gz
-  sha256: d5dc1fa273399bc1c8c93daeae180c028ecc709a455bd95a3e024e34ea1b3dea
+  url: https://files.pythonhosted.org/packages/75/12/a238a22f8c9f4b03cab992982e9f6190c1729d70ab0769e56f580444dd68/symjit-{{ version }}.tar.gz
+  sha256: febc2208cd116b3846c48d5568242aa31ae212b644db336a5237a6efdeced846
 
 build:
   script:
